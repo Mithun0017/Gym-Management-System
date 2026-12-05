@@ -320,16 +320,3 @@ Example:
 
 The current version implements the core gym-member CRUD workflow using Python and MySQL.
 
----
-
-## 👨‍💻 Author
-
-**Mithun**
-
----
-
-## ⭐ Support
-
-If you found this project useful, consider giving the repository a ⭐ on GitHub.
-
----
