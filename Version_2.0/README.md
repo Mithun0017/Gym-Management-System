@@ -122,21 +122,32 @@ The application features:
 
 ## 📸 Screenshots
 
-<p align="center">
-  <i>Application screenshots will be displayed here.</i>
-</p>
-
-<!-- Replace these paths with your actual screenshots -->
-
-<p align="center">
-  <img src="docs/screenshots/login.png" width="45%" alt="Login Screen"/>
-  <img src="docs/screenshots/dashboard.png" width="45%" alt="Dashboard"/>
-</p>
-
-<p align="center">
-  <img src="docs/screenshots/members.png" width="45%" alt="Member Management"/>
-  <img src="docs/screenshots/analytics.png" width="45%" alt="Analytics Dashboard"/>
-</p>
+<table>
+  <tr>
+    <td><img src="screenshots/1.png" width="300"></td>
+    <td><img src="screenshots/2.png" width="300"></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/3.png" width="300"></td>
+    <td><img src="screenshots/4.png" width="300"></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/5.png" width="300"></td>
+    <td><img src="screenshots/6.png" width="300"></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/7.png" width="300"></td>
+    <td><img src="screenshots/8.png" width="300"></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/9.png" width="300"></td>
+    <td><img src="screenshots/10.png" width="300"></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/11.png" width="300"></td>
+    <td><img src="screenshots/12.png" width="300"></td>
+  </tr>
+</table>
 
 ## 🛠️ Technology Stack
 
