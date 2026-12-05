@@ -37,6 +37,12 @@ The system provides basic member management operations such as **adding, viewing
 Gym-Management-System/
 │
 ├── Gym Management.py
+├── screenshots/
+│   ├── main-menu.png
+│   ├── management-menu.png
+│   ├── add-member.png
+│   ├── members-list.png
+│   └── update-member.png
 └── README.md
 ```
 
@@ -294,22 +300,19 @@ Possible improvements for future versions:
 
 ## 📸 Screenshots
 
-Add screenshots of the application here:
-
-```text
-screenshots/
-├── main-menu.png
-├── management-menu.png
-├── add-member.png
-├── members-list.png
-└── update-member.png
-```
-
-Example:
-
-```markdown
-![Main Menu](screenshots/main-menu.png)
-```
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/main-menu.png" width="450"><br><b>Main Menu</b></td>
+    <td align="center"><img src="screenshots/management-menu.png" width="450"><br><b>Management Menu</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/add-member.png" width="450"><br><b>Add Member</b></td>
+    <td align="center"><img src="screenshots/members-list.png" width="450"><br><b>Member Records</b></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src="screenshots/update-member.png" width="450"><br><b>Update Member</b></td>
+  </tr>
+</table>
 
 ---
 
