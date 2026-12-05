@@ -35,15 +35,54 @@ The system provides basic member management operations such as **adding, viewing
 
 ```text
 Gym-Management-System/
-│
-├── Gym Management.py
-├── screenshots/
-│   ├── main-menu.png
-│   ├── management-menu.png
-│   ├── add-member.png
-│   ├── members-list.png
-│   └── update-member.png
-└── README.md
+├── README.md
+├── Version_1.0/
+│   ├── Gym Management.py
+│   ├── README.md
+│   ├── docs/
+│   │   ├── Project Report.pdf
+│   │   └── Source Code.pdf
+│   └── screenshots/
+│       ├── add-member.png
+│       ├── main-menu.png
+│       ├── management-menu.png
+│       ├── members-list.png
+│       └── update-member.png
+└── Version_2.0/
+    ├── README.md
+    ├── __pycache__/                 # Generated Python bytecode
+    ├── analytics.py
+    ├── dashboard.py
+    ├── database.py
+    ├── docs/
+    │   ├── Presentation Slides.pdf
+    │   └── Project Report.pdf
+    ├── equipment.py
+    ├── gym.db
+    ├── install.bat
+    ├── install.sh
+    ├── login.py
+    ├── main.py
+    ├── members.py
+    ├── memberships.py
+    ├── metrics.py
+    ├── payments.py
+    ├── plans.py
+    ├── requirements.txt
+    ├── screenshots/
+    │   ├── 1.png
+    │   ├── 2.png
+    │   ├── 3.png
+    │   ├── 4.png
+    │   ├── 5.png
+    │   ├── 6.png
+    │   ├── 7.png
+    │   ├── 8.png
+    │   ├── 9.png
+    │   ├── 10.png
+    │   ├── 11.png
+    │   └── 12.png
+    └── trainers.py
 ```
 
 ---
@@ -322,4 +361,3 @@ Possible improvements for future versions:
 **Status:** 🟢 Functional / Academic Project
 
 The current version implements the core gym-member CRUD workflow using Python and MySQL.
-
