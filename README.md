@@ -32,7 +32,7 @@
 
 **Mithun**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mithun0017-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Mithun0017)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mithun0017-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mithun0017)
 [![GitHub](https://img.shields.io/badge/GitHub-Mithun0017-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mithun0017)
 [![Email](https://img.shields.io/badge/Email-mithun200617@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mithun200617@gmail.com)
 [![X](https://img.shields.io/badge/X-@mithun1710-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/mithun1710)
