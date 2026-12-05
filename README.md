@@ -28,12 +28,18 @@
 
 ---
 
-## 👤 Author
+## 👨‍💻 Author / Developer
 
 **Mithun**
-- GitHub: [@Mithun0017](https://github.com/Mithun0017)
-- Email: mithun200617@gmail.com
-- LinkedIn: [Mithun0017](https://linkedin.com/in/Mithun0017)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mithun0017-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Mithun0017)
+[![GitHub](https://img.shields.io/badge/GitHub-Mithun0017-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mithun0017)
+[![Email](https://img.shields.io/badge/Email-mithun0017@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mithun0017@gmail.com)
+[![X](https://img.shields.io/badge/X-@mithun1710-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/mithun1710)
+[![Instagram](https://img.shields.io/badge/Instagram-_mithun0017-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_mithun0017)
+[![Twitch](https://img.shields.io/badge/Twitch-mithun0017-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/mithun0017)
+[![Reddit](https://img.shields.io/badge/Reddit-u/Flimsy__Ad__561-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/Flimsy_Ad_561/)
+
 ---
 
 ## ⭐ Show Support
